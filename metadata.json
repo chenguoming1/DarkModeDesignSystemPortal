@@ -1,0 +1,6 @@
+{
+  "name": "Dark Mode Design System Portal",
+  "description": "An interactive, dark-mode first design system documentation portal containing accessible reusable React components, live token viewers, automated accessibility testing, Figma integrations, and rich layout templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
